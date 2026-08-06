@@ -2,11 +2,11 @@
 using namespace std;
 
 int main() {
-    int n;
-    float gradePoint, credit;
-    float totalCredits = 0, weightedGradePoints = 0, cgpa;
+int n;
+float gradePoint, credit;
+float totalCredits = 0, totalGradePoints = 0, cgpa;
 
-    cout << "Enter the number of subjects: ";
+    cout<< "Enter the number of subjects: ";
     cin >> n;
 
     for (int i = 1; i <= n; i++) {
@@ -18,11 +18,12 @@ int main() {
         cout << "Enter Grade Point (out of 10): ";
         cin >> gradePoint;
 
-        weightedGradePoints += gradePoint * credit;
-        totalCredits += credit;
+         totalGradePoints += gradePoint * credit;
+         totalCredits += credit;
     }
 
-    cgpa = weightedGradePoints / totalCredits;
+  
+    cgpa = totalGradePoints / totalCredits;
 
     cout << "\nTotal Credits: " << totalCredits << endl;
     cout << "CGPA = " << cgpa << endl;
